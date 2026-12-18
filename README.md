@@ -1,4 +1,4 @@
-# DownLow for Windows
+# DownLow
 
 DownLow manages file and video downloads on 64-bit Windows. You can pause transfers, resume supported downloads and send files from Firefox or Chromium browsers.
 
