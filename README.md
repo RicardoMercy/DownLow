@@ -10,7 +10,7 @@ To connect a browser, open **Settings → Extension** in DownLow.
 
 ## Update
 
-Starting with version 0.9.0, go to **Settings → General → Check for updates**. If a newer version is available, choose **Update now**. DownLow checks the signed release information and the installer hash before running setup. Active downloads pause during installation. Resume them from **All downloads** after the app restarts.
+Starting with version 0.9.0, go to **Settings → Updates → Check for updates**. If a newer version is available, choose **Update now**. DownLow checks the signed release information and the installer hash before running setup. Active downloads pause during installation. Resume them from **All downloads** after the app restarts.
 
 ## Source
 
